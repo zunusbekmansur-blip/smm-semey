@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zunusbekmansur-blip.github.io/smm-semey/sitemap.xml
